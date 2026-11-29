@@ -1,124 +1,161 @@
 # PromptLab — Interactive AI Learning
 
-**Media pembelajaran interaktif AI & Prompt Engineering untuk mahasiswa**
+**Media pembelajaran interaktif AI dan Prompt Engineering untuk mahasiswa**
 
-![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178c6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white) ![Status](https://img.shields.io/badge/Status-Proyek%20Akademik-253356)
+![React 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
+![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6?logo=typescript&logoColor=white)
+![Vite 6](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Proyek%20Akademik-253356)
 
-PromptLab adalah aplikasi web **berbahasa Indonesia** untuk membantu mahasiswa memahami dasar AI, menyusun instruksi (*prompt*) yang lebih terarah, dan mengevaluasi penggunaan AI secara kritis dan bertanggung jawab. Pembelajaran menggabungkan modul, latihan dengan umpan balik, *Prompt Builder*, pre-test, post-test, serta refleksi mandiri.
+**[Coba PromptLab (Live Demo)](https://promptlab-interactive-learning.netlify.app/)** · **[Dokumentasi ADDIE](docs/addie/01-analysis.md)** · **[Pengujian GitHub Actions](https://github.com/lathivaalmasea/promptlab-interactive-ai-learning/actions)**
 
-> **Catatan:** PromptLab **bukan chatbot** dan **tidak terhubung ke API AI**. Prompt Builder menyusun teks instruksi dan menilai **kelengkapan struktur**, bukan kualitas jawaban model AI. Proyek masih bersifat akademik; uji coba pembelajaran dengan peserta belum dilaksanakan.
+PromptLab adalah aplikasi web pembelajaran mandiri berbahasa Indonesia yang dirancang untuk membantu mahasiswa mengenal konsep *Artificial Intelligence* (AI), mempelajari cara menyusun *prompt* yang terstruktur, dan menggunakan AI secara kritis serta bertanggung jawab. Aplikasi menggabungkan materi singkat, latihan dengan umpan balik, penyusunan prompt, dan evaluasi pembelajaran dalam satu alur yang dapat diakses melalui browser.
+
+> **Tentang aplikasi:** PromptLab **bukan chatbot** dan **tidak menggunakan API model AI**. Prompt Builder merangkai teks instruksi dan mengukur **kelengkapan strukturnya**, bukan akurasi atau kualitas jawaban dari model AI.
 
 ## Tampilan aplikasi
 
-![Halaman beranda PromptLab](docs/screenshots/landing-desktop.jpg)
+![Tampilan beranda PromptLab di desktop](docs/screenshots/landing-desktop.jpg)
 
 <details>
-<summary>Lihat tampilan dashboard pada layar ponsel</summary>
+<summary>Lihat tampilan dashboard pada perangkat seluler</summary>
 
-![Dashboard PromptLab pada layar ponsel](docs/screenshots/dashboard-mobile.jpg)
+![Tampilan dashboard PromptLab di perangkat seluler](docs/screenshots/dashboard-mobile.jpg)
 
 </details>
 
-## Fitur unggulan
+## Fitur utama
 
-| Fitur | Implementasi |
+| Fitur | Deskripsi |
 | --- | --- |
-| **4 modul pembelajaran** | Mengenal AI, Dasar Prompt, Teknik Prompt, dan Etika Penggunaan AI; setiap modul dilengkapi contoh akademik, latihan, dan umpan balik. |
-| **Prompt Builder** | Menggabungkan enam unsur instruksi: peran, tugas, konteks, audiens, batasan, dan format; tersedia empat skenario latihan. |
-| **Rubrik 0–100** | Penilaian berbobot terhadap kelengkapan keenam unsur prompt serta rekomendasi perbaikan. |
-| **Pre-test & post-test** | Masing-masing 10 soal pilihan ganda; post-test terbuka setelah empat modul selesai. |
-| **Hasil & refleksi** | Pembahasan soal, perbandingan nilai, rekomendasi tinjauan materi, dan refleksi pembelajaran. |
-| **Progres belajar** | Melacak empat modul dan dua asesmen; jawaban, progres, dan refleksi tersimpan pada browser melalui `localStorage`. |
-| **Responsif** | Antarmuka untuk desktop maupun layar ponsel, dengan navigasi dan label kontrol yang dapat diakses. |
+| **Modul pembelajaran** | Empat modul tentang pengenalan AI, dasar prompt engineering, teknik menyusun prompt, dan penggunaan AI yang etis. |
+| **Latihan interaktif** | Soal latihan di setiap modul disertai umpan balik; modul dapat ditandai selesai setelah jawaban latihan benar. |
+| **Prompt Builder** | Menyusun prompt dari enam komponen dengan empat contoh skenario yang berkaitan dengan kegiatan akademik. |
+| **Evaluasi struktur prompt** | Rubrik berbobot 0–100 untuk menunjukkan kelengkapan komponen dan memberikan saran perbaikan. |
+| **Pre-test dan post-test** | Masing-masing terdiri dari 10 soal pilihan ganda. Post-test tersedia setelah keempat modul selesai. |
+| **Hasil belajar dan refleksi** | Menampilkan skor, pembahasan jawaban, perbandingan pre-test dan post-test, serta refleksi mandiri. |
+| **Pelacakan progres** | Menyimpan status modul, draf jawaban tes, hasil evaluasi, dan refleksi menggunakan penyimpanan lokal browser. |
 
-## Pendekatan pembelajaran: ADDIE
+### Materi pembelajaran
 
-Rancangan aplikasi menggunakan model **ADDIE** sebagai kerangka kerja dokumentasi dan pengembangan media pembelajaran.
+1. **Mengenal Artificial Intelligence** — konsep AI, *machine learning*, AI generatif, manfaat, dan keterbatasannya.
+2. **Dasar-Dasar Prompt Engineering** — cara merumuskan instruksi yang spesifik dan memilih informasi pendukung.
+3. **Teknik Menyusun Prompt Efektif** — *role prompting*, *zero-shot*, *few-shot*, iterasi, serta pemeriksaan hasil.
+4. **Penggunaan AI Secara Etis dan Bertanggung Jawab** — kejujuran akademik, privasi, bias, dan verifikasi informasi.
 
-| Tahap | Dokumen | Status |
-| --- | --- | --- |
-| **Analysis** | [Analisis kebutuhan awal](docs/addie/01-analysis.md) | Berdasarkan asumsi desain; belum divalidasi melalui survei/wawancara. |
-| **Design** | [Tujuan, aktivitas, asesmen, dan rubrik](docs/addie/02-design.md) | Dirancang. |
-| **Development** | [Implementasi dan struktur aplikasi](docs/addie/03-development.md) | Diimplementasikan. |
-| **Implementation** | [Rencana uji coba dengan mahasiswa](docs/addie/04-implementation.md) | **Uji coba pengguna belum dilaksanakan.** |
-| **Evaluation** | [Pengujian perangkat lunak dan rencana evaluasi pembelajaran](docs/addie/05-evaluation.md) | Pengujian perangkat lunak terdokumentasi; hasil belajar peserta belum tersedia. |
+### Cara belajar dengan PromptLab
 
-## Teknologi
+1. Buka **Live Demo**, lalu pilih **Mulai Belajar**.
+2. Kerjakan **pre-test** untuk mengetahui pemahaman awal.
+3. Pelajari empat modul dan selesaikan latihan pada masing-masing modul.
+4. Gunakan **Prompt Builder** untuk mencoba menyusun instruksi yang lebih terarah.
+5. Setelah seluruh modul selesai, kerjakan **post-test** dan tinjau hasil serta refleksi pembelajaran.
 
-- **Frontend:** React 19, TypeScript, Vite 6, Tailwind CSS 4, React Router, Lucide React.
-- **Testing:** Vitest dan React Testing Library.
-- **Penyimpanan:** `localStorage` di perangkat pengguna (tanpa database dan akun).
-- **Deployment:** Static hosting, dengan konfigurasi Vercel dan Netlify.
+## Prompt Builder dan rubrik penilaian
 
-## Menjalankan secara lokal
+Prompt Builder menyusun instruksi menggunakan enam komponen berikut:
 
-**Prasyarat:** Node.js **20.19+** (disarankan Node.js 22 LTS) dan npm.
+| Komponen | Bobot |
+| --- | ---: |
+| Peran AI | 10 |
+| Tugas | 30 |
+| Konteks | 20 |
+| Target audiens | 15 |
+| Batasan | 10 |
+| Format keluaran | 15 |
+| **Total** | **100** |
+
+Skor dihitung dari komponen yang terisi. **Nilai 100 tidak berarti prompt pasti menghasilkan jawaban terbaik**; pengguna tetap perlu menguji dan memeriksa respons saat prompt digunakan pada layanan AI yang dipilihnya.
+
+## Teknologi yang digunakan
+
+- **Frontend:** React 19, TypeScript, Vite 6, Tailwind CSS 4.
+- **Navigasi dan antarmuka:** React Router dan Lucide React.
+- **Pengujian:** Vitest dan React Testing Library.
+- **Penyimpanan data:** `localStorage` pada browser pengguna.
+- **Deployment:** situs statis melalui Netlify; konfigurasi Vercel juga tersedia dalam repository.
+
+Aplikasi tidak memerlukan akun pengguna, database server, atau backend aplikasi untuk menjalankan fitur yang tersedia.
+
+## Pendekatan pengembangan: ADDIE
+
+Pengembangan PromptLab didokumentasikan menggunakan kerangka **ADDIE (Analysis, Design, Development, Implementation, Evaluation)**.
+
+| Tahap | Penerapan pada proyek |
+| --- | --- |
+| **Analysis** | Merumuskan kebutuhan awal pembelajaran berdasarkan asumsi desain yang masih perlu divalidasi dengan pengguna. |
+| **Design** | Menyusun tujuan belajar, struktur materi, latihan, alur asesmen, dan rubrik Prompt Builder. |
+| **Development** | Mengimplementasikan antarmuka, materi, logika penilaian, penyimpanan progres, serta pengujian perangkat lunak. |
+| **Implementation** | Menyusun rencana uji coba pembelajaran; **uji coba dengan mahasiswa belum dilaksanakan**. |
+| **Evaluation** | Melaksanakan pengujian teknis aplikasi; evaluasi dampak pembelajaran pada peserta belum dilakukan. |
+
+Dokumentasi selengkapnya tersedia pada folder [`docs/addie/`](docs/addie/).
+
+## Menjalankan aplikasi secara lokal
+
+**Prasyarat:** Node.js versi **20.19 atau lebih baru** dan npm.
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Buka alamat localhost yang ditampilkan oleh Vite di terminal (biasanya `http://localhost:5173`).
+Buka alamat lokal yang ditampilkan oleh Vite pada terminal (umumnya `http://localhost:5173`).
 
-Perintah pengujian dan build:
+Untuk memeriksa aplikasi:
 
 ```bash
-npm run typecheck   # Pemeriksaan TypeScript
-npm test            # Pengujian otomatis
-npm run build       # Build produksi ke folder dist/
-npm run preview     # Pratinjau build produksi
+npm run typecheck  # Pemeriksaan TypeScript
+npm test           # Menjalankan pengujian otomatis
+npm run build      # Membuat build produksi ke dist/
+npm run preview    # Meninjau build produksi
 ```
 
-Folder `node_modules/` dan `dist/` tidak dilacak di repository karena dapat dihasilkan ulang menggunakan langkah di atas.
+Folder `node_modules/` dan `dist/` tidak disertakan dalam repository karena dapat dibuat kembali melalui instalasi dependensi dan proses build.
 
-## Struktur proyek
+## Struktur repository
 
 ```text
 promptlab-interactive-ai-learning/
-├── .github/workflows/ci.yml      # Pemeriksaan otomatis GitHub Actions
+├── .github/workflows/     # GitHub Actions untuk pengujian dan build
 ├── docs/
-│   ├── addie/                    # Tahapan ADDIE
-│   ├── screenshots/              # Dokumentasi visual
-│   ├── PANDUAN_UPLOAD_GITHUB.md  # Panduan publikasi melalui web
-│   ├── DEPLOYMENT.md             # Panduan membuat live demo
-│   └── PORTOFOLIO_MAGANG.md      # Ringkasan proyek untuk CV/portofolio
-├── public/                       # Aset statis dan fallback Netlify
+│   ├── addie/              # Dokumentasi tahapan ADDIE
+│   └── screenshots/        # Gambar antarmuka aplikasi
+├── public/                 # Aset statis dan aturan routing
 ├── src/
-│   ├── data/                     # Materi dan bank soal
-│   ├── tests/                    # Pengujian
-│   ├── App.tsx                   # Routing dan navigasi
-│   ├── Course.tsx                # Modul dan dashboard
-│   ├── Assessment.tsx            # Evaluasi dan hasil belajar
-│   ├── Builder.tsx               # Prompt Builder
-│   ├── learning.ts               # Aturan progres dan validasi
-│   └── prompt.ts                 # Rubrik dan perakitan prompt
+│   ├── data/               # Materi dan soal
+│   ├── tests/              # Pengujian otomatis
+│   ├── App.tsx              # Routing utama
+│   ├── Course.tsx           # Modul dan dashboard belajar
+│   ├── Assessment.tsx       # Pre-test, post-test, dan hasil
+│   ├── Builder.tsx          # Antarmuka Prompt Builder
+│   ├── learning.ts          # Progres dan aturan evaluasi
+│   └── prompt.ts            # Penyusunan dan rubrik prompt
 ├── package.json
-├── package-lock.json
 ├── netlify.toml
-└── vercel.json
+└── vite.config.ts
 ```
 
-## Pengujian dan status
+## Pengujian dan batasan
 
-Dokumentasi asli proyek mencatat **14 pengujian otomatis lulus**, pemeriksaan TypeScript, build produksi, serta pemeriksaan responsivitas pada lebar 375, 768, dan 1440 piksel. Detail pemeriksaan terdapat pada [docs/qa.md](docs/qa.md).
+Proyek menyediakan **14 tes otomatis** yang mencakup alur pembelajaran, evaluasi, penyimpanan progres, dan Prompt Builder. Pemeriksaan TypeScript, pengujian, serta build produksi juga dijalankan melalui [GitHub Actions](https://github.com/lathivaalmasea/promptlab-interactive-ai-learning/actions). Rincian pemeriksaan yang terdokumentasi terdapat pada [`docs/qa.md`](docs/qa.md).
 
-Repository juga menyediakan GitHub Actions untuk menjalankan `npm ci`, pemeriksaan TypeScript, tes, dan build setelah setiap *push* atau *pull request*. Hasil run terbaru dapat dilihat pada tab **Actions** setelah repository dipublikasikan.
+**Batasan yang perlu diperhatikan:**
 
-**Batasan proyek:** tes belum divalidasi secara empiris kepada mahasiswa; peningkatan skor pre-test ke post-test tidak boleh langsung diartikan sebagai bukti efektivitas pembelajaran. Penyimpanan `localStorage` tidak tersinkron antarperangkat. Tidak ada pemanggilan atau keluaran dari model AI eksternal.
+- PromptLab merupakan **proyek akademik**, bukan sistem pembelajaran yang telah divalidasi efektivitasnya melalui uji coba dengan mahasiswa.
+- Skor Prompt Builder menilai **kelengkapan format instruksi**, bukan kualitas keluaran AI.
+- Data progres disimpan **di browser yang digunakan**, tidak tersinkron otomatis ke perangkat lain dan dapat hilang jika data situs dihapus.
+- Tidak ada integrasi dengan layanan AI eksternal; aplikasi tidak menghasilkan jawaban AI secara langsung.
 
-## Deployment dan live demo
+## Akses proyek
 
-Konfigurasi proyek sudah disiapkan untuk hosting statis melalui **Vercel** atau **Netlify**. Lihat [panduan deployment](docs/DEPLOYMENT.md) untuk menampilkan tautan demo publik di bagian *About* repository dan portofolio magang.
-
-**Live Demo:** Belum dipublikasikan — tambahkan URL setelah deployment berhasil.
+- **Live Demo:** [promptlab-interactive-learning.netlify.app](https://promptlab-interactive-learning.netlify.app/)
+- **Source Code:** [github.com/lathivaalmasea/promptlab-interactive-ai-learning](https://github.com/lathivaalmasea/promptlab-interactive-ai-learning)
+- **Panduan deployment:** [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md)
 
 ---
 
-### Portofolio akademik
+**Pengembang:** [Lathiva Safina Almasea](https://github.com/lathivaalmasea)  
+**Konteks:** Proyek akademik dan portofolio pengembangan teknologi pembelajaran digital.
 
-Dikembangkan sebagai proyek media pembelajaran digital dan portofolio untuk bidang **teknologi pembelajaran, pengembangan aplikasi web, dan konten pendidikan**.
-
-**GitHub:** [lathivaalmasea](https://github.com/lathivaalmasea)
-
-> **Lisensi:** Belum menetapkan lisensi penggunaan ulang. File proyek dipublikasikan sebagai portofolio dan contoh pembelajaran akademik.
+**Lisensi:** Repository ini belum menyertakan lisensi penggunaan ulang (`LICENSE`).
