@@ -1,0 +1,58 @@
+export const modules = [
+  {
+    id: 'ai', title: 'Mengenal Artificial Intelligence', short: 'Dasar Artificial Intelligence', time: 15, icon: 'brain', color: 'indigo',
+    description: 'Kenali konsep AI, contoh penggunaannya, dan alasan setiap keluaran perlu diperiksa.',
+    goals: ['Menjelaskan perbedaan AI, machine learning, dan AI generatif.', 'Mengidentifikasi manfaat dan keterbatasan AI dalam kegiatan akademik.'],
+    sections: [
+      ['Apa itu AI?', 'Artificial Intelligence (AI) adalah bidang yang mengembangkan sistem untuk melakukan tugas seperti mengenali pola, menafsirkan bahasa, atau merekomendasikan tindakan. Sebuah sistem bisa sangat baik pada satu tugas dan lemah pada tugas lain. Kemampuannya bergantung pada cara sistem dibuat dan data yang tersedia.'],
+      ['AI, machine learning, dan AI generatif', 'AI adalah payung besarnya. Machine learning (ML) adalah pendekatan yang mempelajari pola dari data. Sistem pendeteksi spam, misalnya, dapat mempelajari ciri pesan dari contoh berlabel. AI generatif menghasilkan konten baru seperti teks, gambar, atau kode, biasanya dengan model yang dilatih menggunakan machine learning.'],
+      ['AI dalam keseharian dan perkuliahan', 'Rekomendasi musik, transkripsi otomatis, dan penyaring pesan merupakan contoh penggunaan AI. Untuk belajar, kamu bisa meminta AI membuat pertanyaan latihan dari catatan sendiri atau menawarkan dua penjelasan untuk konsep yang sulit. Coba jawab pertanyaannya terlebih dahulu sebelum membuka penjelasan.'],
+      ['Kelebihan, keterbatasan, dan berpikir kritis', 'AI bisa mempercepat pencarian ide dan menghasilkan draf dengan cepat. Model juga bisa mengarang rujukan, melewatkan konteks, atau menyajikan pola bias. Pilih satu klaim yang dapat diperiksa, bandingkan dengan buku atau sumber primer, lalu revisi kesimpulanmu berdasarkan bukti.'],
+    ],
+    example: 'Aplikasi mengenali foto daun dari contoh berlabel menggunakan ML. Aplikasi yang membuat ilustrasi daun dari deskripsi memakai AI generatif.',
+    activity: { prompt: 'Manakah tugas yang secara spesifik menunjukkan AI generatif?', options: ['Membuat ilustrasi baru dari deskripsi', 'Mengelompokkan pesan sebagai spam', 'Mendeteksi wajah pada foto'], correct: 0, explanation: 'Membuat ilustrasi menghasilkan konten baru. Pengelompokan spam dan deteksi wajah mengidentifikasi pola pada input yang sudah ada.' },
+    summary: 'AI mencakup berbagai pendekatan. ML mempelajari pola dari data dan AI generatif menggunakannya untuk menghasilkan konten. Periksa klaim sebelum memakainya dalam tugas akademik.',
+  },
+  {
+    id: 'dasar-prompt', title: 'Dasar-Dasar Prompt Engineering', short: 'Dasar Prompt Engineering', time: 18, icon: 'message', color: 'violet',
+    description: 'Pelajari komponen prompt dan ubah instruksi umum menjadi arahan yang spesifik.',
+    goals: ['Mengidentifikasi peran, tugas, konteks, audiens, batasan, dan format.', 'Memperbaiki instruksi sederhana dengan komponen yang relevan.'],
+    sections: [
+      ['Prompt dan prompt engineering', 'Prompt adalah instruksi atau masukan yang kamu berikan kepada model. Prompt engineering adalah proses merancang, menguji, dan memperbaiki instruksi agar keluarannya lebih sesuai dengan tujuan. Mulailah dengan menentukan hasil yang ingin kamu gunakan.'],
+      ['Mengapa instruksi spesifik membantu?', 'Kalimat “Jelaskan database” memberi ruang bagi banyak interpretasi. Model perlu menebak jenis database, tingkat kedalaman, dan panjang jawaban. Menentukan topik dan kebutuhan pembaca mengurangi tebakan yang tidak perlu.'],
+      ['Enam komponen yang dapat dipakai', 'Peran menetapkan sudut pandang, misalnya tutor. Tugas menyebut tindakan yang diminta. Konteks memberi latar situasi atau sumber. Audiens menentukan tingkat bahasa. Batasan mengatur ruang lingkup atau panjang. Format mendefinisikan bentuk keluaran, seperti poin, tabel, atau langkah bernomor.'],
+      ['Pilih detail yang berpengaruh', 'Tugas utama perlu dapat dikenali. Komponen lain sebaiknya mendukung tugas. Untuk penjelasan singkat, audiens dan format bisa lebih berguna daripada peran. Saat menambah batasan, pastikan batasan itu dapat dipenuhi bersamaan, misalnya tiga poin dengan satu kalimat per poin.'],
+    ],
+    example: 'Bertindaklah sebagai tutor Informatika. Jelaskan konsep database relasional kepada mahasiswa semester awal menggunakan Bahasa Indonesia sederhana. Sertakan definisi, tiga contoh penerapan, dan analogi yang mudah dipahami. Sajikan dalam poin-poin singkat.',
+    activity: { prompt: 'Instruksi mana yang secara langsung menetapkan format keluaran?', options: ['Gunakan bahasa sederhana', 'Sajikan dalam tabel dua kolom', 'Bantu mahasiswa semester awal'], correct: 1, explanation: 'Tabel dua kolom mendefinisikan susunan keluaran. Bahasa sederhana menjadi batasan, sedangkan mahasiswa semester awal menentukan audiens.' },
+    summary: 'Tentukan tindakan utama, lalu tambahkan komponen yang membantu model menyesuaikan isi dan bentuk keluaran dengan kebutuhanmu.',
+  },
+  {
+    id: 'teknik-prompt', title: 'Teknik Menyusun Prompt Efektif', short: 'Teknik Prompt Efektif', time: 22, icon: 'spark', color: 'cyan',
+    description: 'Latih role prompting, zero-shot, few-shot, dan iterasi dengan skenario perkuliahan.',
+    goals: ['Memilih teknik prompting sesuai kebutuhan.', 'Menyusun prompt yang terstruktur dan merancang cara memeriksa hasilnya.'],
+    sections: [
+      ['Peran dan konteks', 'Role prompting memberikan sudut pandang. Untuk memahami kode, minta model berperan sebagai tutor Python dan menjelaskan satu alur eksekusi. Context-based prompting memberi informasi situasi. Untuk rencana belajar, sebut topik ujian, waktu yang tersedia, dan bagian yang paling sulit.'],
+      ['Zero-shot dan few-shot', 'Pada zero-shot, kamu langsung memberikan tugas tanpa contoh hasil. Untuk merangkum bacaan, minta tiga gagasan utama dengan satu kalimat per gagasan. Pada few-shot, tambahkan beberapa pasangan masukan dan keluaran untuk menunjukkan pola, misalnya format “klaim — bukti — pertanyaan” pada dua paragraf latihan.'],
+      ['Format dan iterasi', 'Format membantu saat hasil akan langsung digunakan, misalnya tabel jadwal dengan kolom hari, topik, dan latihan. Baca draf pertama, lalu ubah satu instruksi yang paling berpengaruh. Jika usulan ide penelitian terlalu luas, batasi populasi, durasi, dan akses data. Bandingkan draf untuk melihat apa yang berubah.'],
+      ['Pemeriksaan hasil', 'Untuk ringkasan, cocokkan pernyataan dengan bacaan. Untuk kode, jalankan pada masukan kecil dan periksa hasil yang diharapkan. Untuk rencana belajar, tinjau apakah alokasinya sesuai kalender. Teknik prompting membantu mengarahkan keluaran. Akurasi tetap perlu diperiksa dengan sumber atau pengujian yang sesuai.'],
+    ],
+    example: 'Ringkas kutipan yang saya tempel menjadi tiga temuan. Buat tabel berisi temuan dan bukti dari kutipan. Tulis “tidak disebutkan” untuk informasi yang tidak tersedia.',
+    activity: { prompt: 'Perbaiki “Buat jadwal belajar” untuk mahasiswa yang punya tiga hari sebelum ujian statistik. Pilih revisi yang paling sesuai, lalu coba tulis versimu di Prompt Builder.', options: ['Buat jadwal yang bagus dan lengkap', 'Berikan tips populer tentang belajar', 'Susun jadwal tiga hari, 45 menit per hari, untuk peluang dan regresi. Sertakan satu latihan per hari dalam tabel.'], correct: 2, explanation: 'Revisi ini menyatakan durasi, ruang lingkup, bentuk latihan, dan format. Uji apakah setiap sesi bisa diselesaikan dalam 45 menit.' },
+    summary: 'Tambahkan peran, konteks, atau contoh sesuai kebutuhan. Tentukan bentuk hasil, perbaiki instruksi setelah membaca draf, dan periksa hasil sebelum digunakan.',
+  },
+  {
+    id: 'etika', title: 'Penggunaan AI Secara Etis dan Bertanggung Jawab', short: 'Etika dan Tanggung Jawab', time: 17, icon: 'shield', color: 'green',
+    description: 'Terapkan kejujuran akademik, perlindungan data, dan verifikasi informasi.',
+    goals: ['Mengenali risiko privasi, bias, dan halusinasi.', 'Memilih tindakan yang sesuai dengan aturan akademik serta menjelaskan alasannya.'],
+    sections: [
+      ['Kejujuran akademik', 'Baca instruksi dosen dan kebijakan institusi sebelum menggunakan AI. Jika penggunaan diizinkan untuk mencari ide, simpan catatan bantuan yang dipakai dan ikuti aturan pengungkapan. Kamu tetap bertanggung jawab atas argumen, kutipan, dan pemahaman isi tugas.'],
+      ['Halusinasi dan verifikasi', 'Halusinasi adalah keluaran yang tampak meyakinkan tetapi keliru atau tidak berdasar. Jika model memberi sitasi, periksa judul, penulis, dan isi sumber di katalog atau situs penerbit. Gunakan hanya sumber yang sudah kamu temukan dan baca.'],
+      ['Privasi dan keamanan data', 'Gunakan data secukupnya dan periksa izin sebelum membagikannya. Hindari memasukkan nomor induk, riwayat kesehatan, atau data wawancara yang dapat mengidentifikasi peserta. Untuk berlatih, buat contoh sintetis yang tidak berasal dari peserta nyata.'],
+      ['Bias dan pemahaman mandiri', 'Keluaran bisa mencerminkan stereotip atau mengabaikan kelompok tertentu. Tinjau apakah rekomendasi didasarkan pada bukti yang relevan, lalu cari sudut pandang yang belum tercakup. Gunakan AI untuk memancing pertanyaan, kemudian jelaskan kembali jawaban dengan kata-katamu sendiri dan cek pemahaman lewat contoh baru.'],
+    ],
+    example: 'Jika dosen mengizinkan AI untuk menyusun kerangka, kamu bisa meminta alternatif urutan bagian. Tulis argumen sendiri, verifikasi sumber, dan catat penggunaan AI sesuai petunjuk tugas.',
+    activity: { prompt: 'Dosen mengizinkan AI untuk ide awal. Data wawancara tugas masih memuat nama responden. Apa langkah paling tepat?', options: ['Unggah semua transkrip agar rekomendasi lebih rinci', 'Gunakan contoh sintetis untuk ide awal dan ikuti aturan pengungkapan', 'Salin hasil dan hapus catatan penggunaan AI'], correct: 1, explanation: 'Contoh sintetis membantu mencari ide tanpa membagikan identitas responden. Pengungkapan mengikuti ketentuan dosen.' },
+    summary: 'Ikuti aturan akademik, lindungi data, cek sumber dan potensi bias, serta pertahankan tanggung jawab atas pekerjaanmu.',
+  },
+] as const
